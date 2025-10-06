@@ -21,7 +21,9 @@
               { "glob": "**/*", "input": "src/assets", "output": "/assets/" }
             ],
             "styles": [],
-            "scripts": []
+            "scripts": [
+              "src/assets/vendor/ng-grid-element/main.js"
+            ]
           },
           "configurations": {
             "production": {
