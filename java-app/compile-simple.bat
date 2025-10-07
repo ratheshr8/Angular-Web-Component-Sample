@@ -6,7 +6,7 @@ REM Check if Java is available
 java -version >nul 2>&1
 if %errorlevel% neq 0 (
     echo ERROR: Java is not installed or not in PATH
-    echo Please install Java 17 or later
+    echo Please install Java 11 or later
     pause
     exit /b 1
 )

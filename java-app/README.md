@@ -4,7 +4,7 @@ This is a **core Java application** using embedded Jetty server that demonstrate
 
 ## Features
 
-- **Core Java 17** with embedded Jetty server
+- **Core Java 11** with embedded Jetty server
 - **Pure servlet-based** web application
 - **In-memory data storage** with HashMap
 - **REST API** endpoints for CRUD operations
@@ -50,7 +50,7 @@ copy dist\ng-grid-element\main.js java-app\src\main\resources\static\ng-grid-ele
 
 ### 2. Run the Java Application
 
-**Prerequisites:** Java 17+ and Maven 3.6+ installed
+**Prerequisites:** Java 11+ and Maven 3.6+ installed
 
 ```bash
 cd java-app

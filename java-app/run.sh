@@ -6,7 +6,7 @@ echo
 # Check if Java is available
 if ! command -v java &> /dev/null; then
     echo "ERROR: Java is not installed or not in PATH"
-    echo "Please install Java 17 or later"
+    echo "Please install Java 11 or later"
     exit 1
 fi
 
